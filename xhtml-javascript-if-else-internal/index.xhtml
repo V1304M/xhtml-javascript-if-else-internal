@@ -1,0 +1,36 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <title>If-Else Internal</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <script type="text/javascript">
+    var umur = prompt("Masukkan umur Anda:");
+    var jenisKelamin = prompt("Masukkan jenis kelamin (M/F):");
+
+    umur = parseInt(umur);
+
+    if (umur >= 17) {
+        if (jenisKelamin === "M") {
+            alert("Anda laki-laki dewasa.");
+        } else if (jenisKelamin === "F") {
+            alert("Anda perempuan dewasa.");
+        } else {
+            alert("Input tidak valid.");
+        }
+    } else {
+        if (jenisKelamin === "M") {
+            alert("Anda laki-laki belum dewasa.");
+        } else if (jenisKelamin === "F") {
+            alert("Anda perempuan belum dewasa.");
+        } else {
+            alert("Input tidak valid.");
+        }
+    }
+    </script>
+</head>
+<body>
+    <h1>Internal If-Else Script</h1>
+    <p>Popup otomatis muncul saat halaman dimuat.</p>
+</body>
+</html>
